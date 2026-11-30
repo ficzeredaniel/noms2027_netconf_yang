@@ -1,0 +1,41 @@
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type" xmlns:sched="urn:ieee:std:802.1Q:yang:ieee802-dot1q-sched">
+  <interface>
+    <name>eth3</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <bridge-port xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+      <gate-parameter-table xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-sched-bridge">
+        <gate-enabled>true</gate-enabled>
+        <admin-gate-states>221</admin-gate-states>
+        <admin-control-list>
+          <gate-control-entry>
+            <index>0</index>
+            <operation-name>sched:set-gate-states</operation-name>
+            <time-interval-value>2440500</time-interval-value>
+            <gate-states-value>100</gate-states-value>
+          </gate-control-entry>
+          <gate-control-entry>
+            <index>1</index>
+            <operation-name>sched:set-gate-states</operation-name>
+            <time-interval-value>6102000</time-interval-value>
+            <gate-states-value>159</gate-states-value>
+          </gate-control-entry>
+          <gate-control-entry>
+            <index>2</index>
+            <operation-name>sched:set-gate-states</operation-name>
+            <time-interval-value>503500</time-interval-value>
+            <gate-states-value>102</gate-states-value>
+          </gate-control-entry>
+        </admin-control-list>
+        <admin-cycle-time>
+          <numerator>9046000</numerator>
+          <denominator>1000000000</denominator>
+        </admin-cycle-time>
+        <admin-cycle-time-extension>10000</admin-cycle-time-extension>
+        <admin-base-time>
+          <seconds>945021549</seconds>
+          <nanoseconds>248207712</nanoseconds>
+        </admin-base-time>
+      </gate-parameter-table>
+    </bridge-port>
+  </interface>
+</interfaces>

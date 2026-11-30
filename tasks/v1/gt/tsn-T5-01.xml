@@ -1,0 +1,58 @@
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type" xmlns:sched="urn:ieee:std:802.1Q:yang:ieee802-dot1q-sched">
+  <interface>
+    <name>eth5</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <bridge-port xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+      <gate-parameter-table xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-sched-bridge">
+        <gate-enabled>true</gate-enabled>
+        <admin-gate-states>8</admin-gate-states>
+        <admin-control-list>
+          <gate-control-entry>
+            <index>0</index>
+            <operation-name>sched:set-gate-states</operation-name>
+            <time-interval-value>2426500</time-interval-value>
+            <gate-states-value>28</gate-states-value>
+          </gate-control-entry>
+          <gate-control-entry>
+            <index>1</index>
+            <operation-name>sched:set-gate-states</operation-name>
+            <time-interval-value>323000</time-interval-value>
+            <gate-states-value>140</gate-states-value>
+          </gate-control-entry>
+        </admin-control-list>
+        <admin-cycle-time>
+          <numerator>2749500</numerator>
+          <denominator>1000000000</denominator>
+        </admin-cycle-time>
+      </gate-parameter-table>
+    </bridge-port>
+  </interface>
+  <interface>
+    <name>eth6</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <bridge-port xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+      <gate-parameter-table xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-sched-bridge">
+        <gate-enabled>true</gate-enabled>
+        <admin-gate-states>144</admin-gate-states>
+        <admin-control-list>
+          <gate-control-entry>
+            <index>0</index>
+            <operation-name>sched:set-gate-states</operation-name>
+            <time-interval-value>1131000</time-interval-value>
+            <gate-states-value>33</gate-states-value>
+          </gate-control-entry>
+          <gate-control-entry>
+            <index>1</index>
+            <operation-name>sched:set-gate-states</operation-name>
+            <time-interval-value>1680000</time-interval-value>
+            <gate-states-value>101</gate-states-value>
+          </gate-control-entry>
+        </admin-control-list>
+        <admin-cycle-time>
+          <numerator>2811000</numerator>
+          <denominator>1000000000</denominator>
+        </admin-cycle-time>
+      </gate-parameter-table>
+    </bridge-port>
+  </interface>
+</interfaces>

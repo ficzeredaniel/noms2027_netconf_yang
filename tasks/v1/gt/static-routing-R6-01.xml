@@ -1,0 +1,31 @@
+<routing xmlns="urn:ietf:params:xml:ns:yang:ietf-routing" xmlns:rt="urn:ietf:params:xml:ns:yang:ietf-routing">
+  <control-plane-protocols>
+    <control-plane-protocol>
+      <type>rt:static</type>
+      <name>static-routes0</name>
+      <static-routes>
+        <ipv4 xmlns="urn:ietf:params:xml:ns:yang:ietf-ipv4-unicast-routing">
+          <route>
+            <destination-prefix>192.168.12.192/28</destination-prefix>
+            <next-hop>
+              <next-hop-list>
+                <next-hop>
+                  <index>1</index>
+                  <next-hop-address>172.21.34.165</next-hop-address>
+                </next-hop>
+                <next-hop>
+                  <index>2</index>
+                  <next-hop-address>172.21.34.55</next-hop-address>
+                </next-hop>
+                <next-hop>
+                  <index>3</index>
+                  <next-hop-address>172.21.34.223</next-hop-address>
+                </next-hop>
+              </next-hop-list>
+            </next-hop>
+          </route>
+        </ipv4>
+      </static-routes>
+    </control-plane-protocol>
+  </control-plane-protocols>
+</routing>

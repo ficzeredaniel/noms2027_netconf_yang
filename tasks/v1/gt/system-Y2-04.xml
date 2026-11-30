@@ -1,0 +1,22 @@
+<system xmlns="urn:ietf:params:xml:ns:yang:ietf-system">
+  <dns-resolver>
+    <search>ops-grid.internal</search>
+    <search>lab.ops-grid.internal</search>
+    <server>
+      <name>dns1</name>
+      <udp-and-tcp>
+        <address>172.31.196.234</address>
+      </udp-and-tcp>
+    </server>
+    <server>
+      <name>dns2</name>
+      <udp-and-tcp>
+        <address>172.20.32.240</address>
+      </udp-and-tcp>
+    </server>
+    <options>
+      <timeout>3</timeout>
+      <attempts>1</attempts>
+    </options>
+  </dns-resolver>
+</system>

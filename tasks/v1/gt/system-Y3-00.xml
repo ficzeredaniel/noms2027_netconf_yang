@@ -1,0 +1,23 @@
+<system xmlns="urn:ietf:params:xml:ns:yang:ietf-system">
+  <ntp>
+    <server>
+      <name>ntp1</name>
+      <udp>
+        <address>10.173.207.229</address>
+      </udp>
+      <iburst>true</iburst>
+    </server>
+    <server>
+      <name>ntp2</name>
+      <udp>
+        <address>172.29.78.190</address>
+      </udp>
+    </server>
+    <server>
+      <name>ntp3</name>
+      <udp>
+        <address>10.41.79.231</address>
+      </udp>
+    </server>
+  </ntp>
+</system>

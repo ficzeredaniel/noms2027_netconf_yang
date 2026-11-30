@@ -1,0 +1,22 @@
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type">
+  <interface>
+    <name>eth2</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <enabled>false</enabled>
+    <ipv4 xmlns="urn:ietf:params:xml:ns:yang:ietf-ip">
+      <address>
+        <ip>172.27.167.100</ip>
+        <prefix-length>27</prefix-length>
+      </address>
+    </ipv4>
+    <ipv6 xmlns="urn:ietf:params:xml:ns:yang:ietf-ip">
+      <address>
+        <ip>fd1f:f6b3:4d39:36c6::8ef7</ip>
+        <prefix-length>64</prefix-length>
+      </address>
+      <autoconf>
+        <create-global-addresses>false</create-global-addresses>
+      </autoconf>
+    </ipv6>
+  </interface>
+</interfaces>

@@ -1,0 +1,20 @@
+<nat xmlns="urn:ietf:params:xml:ns:yang:ietf-nat" xmlns:nat="urn:ietf:params:xml:ns:yang:ietf-nat">
+  <instances>
+    <instance>
+      <id>10</id>
+      <enable>true</enable>
+      <type>nat:napt44</type>
+      <policy>
+        <id>10</id>
+        <external-ip-address-pool>
+          <pool-id>6</pool-id>
+          <external-ip-pool>100.95.213.203/32</external-ip-pool>
+        </external-ip-address-pool>
+        <subscriber-match>
+          <match-id>1</match-id>
+          <subnet>10.152.249.0/24</subnet>
+        </subscriber-match>
+      </policy>
+    </instance>
+  </instances>
+</nat>

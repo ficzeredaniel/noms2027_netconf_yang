@@ -1,0 +1,49 @@
+<bridges xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge" xmlns:dot1q="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+  <bridge>
+    <name>bridge0</name>
+    <address>2A-A2-1A-79-05-1B</address>
+    <bridge-type>dot1q:customer-vlan-bridge</bridge-type>
+    <component>
+      <name>cvc1</name>
+      <type>dot1q:c-vlan-component</type>
+      <filtering-database>
+        <aging-time>3600</aging-time>
+        <vlan-registration-entry>
+          <database-id>1</database-id>
+          <vids>1389</vids>
+          <port-map>
+            <port-ref>1</port-ref>
+            <static-vlan-registration-entries>
+              <vlan-transmitted>untagged</vlan-transmitted>
+            </static-vlan-registration-entries>
+          </port-map>
+        </vlan-registration-entry>
+      </filtering-database>
+      <bridge-vlan>
+        <vlan>
+          <vid>1048</vid>
+          <name>mgmt</name>
+        </vlan>
+        <vlan>
+          <vid>1389</vid>
+          <name>guests</name>
+        </vlan>
+        <vlan>
+          <vid>1688</vid>
+          <name>wifi</name>
+        </vlan>
+      </bridge-vlan>
+    </component>
+  </bridge>
+</bridges>
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type">
+  <interface>
+    <name>eth1</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <bridge-port xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+      <bridge-name>bridge0</bridge-name>
+      <component-name>cvc1</component-name>
+      <pvid>1389</pvid>
+    </bridge-port>
+  </interface>
+</interfaces>

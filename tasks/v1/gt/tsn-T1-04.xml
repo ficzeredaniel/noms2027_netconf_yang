@@ -1,0 +1,30 @@
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type" xmlns:sched="urn:ieee:std:802.1Q:yang:ieee802-dot1q-sched">
+  <interface>
+    <name>eth1</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <bridge-port xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+      <gate-parameter-table xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-sched-bridge">
+        <gate-enabled>true</gate-enabled>
+        <admin-gate-states>1</admin-gate-states>
+        <admin-control-list>
+          <gate-control-entry>
+            <index>0</index>
+            <operation-name>sched:set-gate-states</operation-name>
+            <time-interval-value>931500</time-interval-value>
+            <gate-states-value>74</gate-states-value>
+          </gate-control-entry>
+          <gate-control-entry>
+            <index>1</index>
+            <operation-name>sched:set-gate-states</operation-name>
+            <time-interval-value>317000</time-interval-value>
+            <gate-states-value>151</gate-states-value>
+          </gate-control-entry>
+        </admin-control-list>
+        <admin-cycle-time>
+          <numerator>1248500</numerator>
+          <denominator>1000000000</denominator>
+        </admin-cycle-time>
+      </gate-parameter-table>
+    </bridge-port>
+  </interface>
+</interfaces>

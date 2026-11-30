@@ -1,0 +1,5 @@
+<system xmlns="urn:ietf:params:xml:ns:yang:ietf-system">
+  <clock>
+    <timezone-utc-offset>600</timezone-utc-offset>
+  </clock>
+</system>

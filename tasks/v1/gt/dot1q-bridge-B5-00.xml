@@ -1,0 +1,63 @@
+<bridges xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge" xmlns:dot1q="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+  <bridge>
+    <name>bridge0</name>
+    <address>5E-E4-5B-51-DA-D4</address>
+    <bridge-type>dot1q:customer-vlan-bridge</bridge-type>
+    <component>
+      <name>cvc1</name>
+      <type>dot1q:c-vlan-component</type>
+      <filtering-database>
+        <filtering-entry>
+          <database-id>1</database-id>
+          <vids>677</vids>
+          <address>56-17-04-8E-CA-E2</address>
+          <port-map>
+            <port-ref>1</port-ref>
+            <static-filtering-entries>
+              <control-element>filter</control-element>
+            </static-filtering-entries>
+          </port-map>
+        </filtering-entry>
+        <filtering-entry>
+          <database-id>1</database-id>
+          <vids>2879</vids>
+          <address>8A-26-B8-7A-D2-3D</address>
+          <port-map>
+            <port-ref>2</port-ref>
+            <static-filtering-entries>
+              <control-element>filter</control-element>
+            </static-filtering-entries>
+          </port-map>
+        </filtering-entry>
+      </filtering-database>
+      <bridge-vlan>
+        <vlan>
+          <vid>677</vid>
+          <name>backup</name>
+        </vlan>
+        <vlan>
+          <vid>2879</vid>
+          <name>sensors</name>
+        </vlan>
+      </bridge-vlan>
+    </component>
+  </bridge>
+</bridges>
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type">
+  <interface>
+    <name>eth1</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <bridge-port xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+      <bridge-name>bridge0</bridge-name>
+      <component-name>cvc1</component-name>
+    </bridge-port>
+  </interface>
+  <interface>
+    <name>eth2</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <bridge-port xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+      <bridge-name>bridge0</bridge-name>
+      <component-name>cvc1</component-name>
+    </bridge-port>
+  </interface>
+</interfaces>

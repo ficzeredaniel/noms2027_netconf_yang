@@ -1,0 +1,26 @@
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type">
+  <interface>
+    <name>eth1</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <bridge-port xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+      <gate-parameter-table xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-sched-bridge">
+        <queue-max-sdu-table>
+          <traffic-class>1</traffic-class>
+          <queue-max-sdu>128</queue-max-sdu>
+        </queue-max-sdu-table>
+        <queue-max-sdu-table>
+          <traffic-class>3</traffic-class>
+          <queue-max-sdu>512</queue-max-sdu>
+        </queue-max-sdu-table>
+        <queue-max-sdu-table>
+          <traffic-class>4</traffic-class>
+          <queue-max-sdu>1500</queue-max-sdu>
+        </queue-max-sdu-table>
+        <queue-max-sdu-table>
+          <traffic-class>5</traffic-class>
+          <queue-max-sdu>1500</queue-max-sdu>
+        </queue-max-sdu-table>
+      </gate-parameter-table>
+    </bridge-port>
+  </interface>
+</interfaces>

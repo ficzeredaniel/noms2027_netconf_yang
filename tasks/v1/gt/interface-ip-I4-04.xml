@@ -1,0 +1,52 @@
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type">
+  <interface>
+    <name>eth2</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <ipv4 xmlns="urn:ietf:params:xml:ns:yang:ietf-ip">
+      <address>
+        <ip>172.17.87.121</ip>
+        <prefix-length>30</prefix-length>
+      </address>
+    </ipv4>
+  </interface>
+  <interface>
+    <name>eth3</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <ipv4 xmlns="urn:ietf:params:xml:ns:yang:ietf-ip">
+      <address>
+        <ip>172.16.147.146</ip>
+        <prefix-length>26</prefix-length>
+      </address>
+    </ipv4>
+  </interface>
+  <interface>
+    <name>eth4</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <ipv4 xmlns="urn:ietf:params:xml:ns:yang:ietf-ip">
+      <address>
+        <ip>172.23.151.75</ip>
+        <prefix-length>28</prefix-length>
+      </address>
+    </ipv4>
+  </interface>
+  <interface>
+    <name>eth5</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <ipv4 xmlns="urn:ietf:params:xml:ns:yang:ietf-ip">
+      <address>
+        <ip>172.21.64.199</ip>
+        <prefix-length>26</prefix-length>
+      </address>
+    </ipv4>
+  </interface>
+  <interface>
+    <name>lo3</name>
+    <type>ianaift:softwareLoopback</type>
+    <ipv6 xmlns="urn:ietf:params:xml:ns:yang:ietf-ip">
+      <address>
+        <ip>fd03:b9b3:ae7:7b46:a90d:bb61:2716:3be2</ip>
+        <prefix-length>128</prefix-length>
+      </address>
+    </ipv6>
+  </interface>
+</interfaces>

@@ -1,0 +1,24 @@
+<bridges xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge" xmlns:dot1q="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+  <bridge>
+    <name>sw0</name>
+    <address>16-9F-94-E1-56-42</address>
+    <bridge-type>dot1q:customer-vlan-bridge</bridge-type>
+    <component>
+      <name>cvc1</name>
+      <type>dot1q:c-vlan-component</type>
+      <filtering-database>
+        <aging-time>600</aging-time>
+      </filtering-database>
+      <bridge-vlan>
+        <vlan>
+          <vid>2251</vid>
+          <name>sensors</name>
+        </vlan>
+        <vlan>
+          <vid>3597</vid>
+          <name>cameras</name>
+        </vlan>
+      </bridge-vlan>
+    </component>
+  </bridge>
+</bridges>

@@ -1,0 +1,4 @@
+<system xmlns="urn:ietf:params:xml:ns:yang:ietf-system">
+  <contact>Plant Automation</contact>
+  <hostname>fw-33</hostname>
+</system>

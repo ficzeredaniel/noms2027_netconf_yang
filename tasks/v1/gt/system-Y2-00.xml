@@ -1,0 +1,22 @@
+<system xmlns="urn:ietf:params:xml:ns:yang:ietf-system">
+  <dns-resolver>
+    <server>
+      <name>dns1</name>
+      <udp-and-tcp>
+        <address>fdc3:88ec:c352:9354::bef5</address>
+      </udp-and-tcp>
+    </server>
+    <server>
+      <name>dns2</name>
+      <udp-and-tcp>
+        <address>fdc3:88ec:c352:e2ee::7eed</address>
+      </udp-and-tcp>
+    </server>
+    <server>
+      <name>dns3</name>
+      <udp-and-tcp>
+        <address>172.23.23.124</address>
+      </udp-and-tcp>
+    </server>
+  </dns-resolver>
+</system>

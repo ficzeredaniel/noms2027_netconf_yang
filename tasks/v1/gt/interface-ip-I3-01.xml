@@ -1,0 +1,16 @@
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type">
+  <interface>
+    <name>eth4</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <ipv4 xmlns="urn:ietf:params:xml:ns:yang:ietf-ip">
+      <address>
+        <ip>172.21.198.36</ip>
+        <prefix-length>25</prefix-length>
+      </address>
+      <address>
+        <ip>10.37.11.166</ip>
+        <prefix-length>24</prefix-length>
+      </address>
+    </ipv4>
+  </interface>
+</interfaces>

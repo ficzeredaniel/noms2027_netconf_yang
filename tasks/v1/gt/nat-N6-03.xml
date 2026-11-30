@@ -1,0 +1,39 @@
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type">
+  <interface>
+    <name>eth2</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <ipv4 xmlns="urn:ietf:params:xml:ns:yang:ietf-ip">
+      <address>
+        <ip>100.101.15.173</ip>
+        <prefix-length>30</prefix-length>
+      </address>
+    </ipv4>
+  </interface>
+</interfaces>
+<nat xmlns="urn:ietf:params:xml:ns:yang:ietf-nat" xmlns:nat="urn:ietf:params:xml:ns:yang:ietf-nat">
+  <instances>
+    <instance>
+      <id>15</id>
+      <enable>true</enable>
+      <type>nat:basic-nat44</type>
+      <policy>
+        <id>8</id>
+        <external-ip-address-pool>
+          <pool-id>2</pool-id>
+          <external-ip-pool>100.98.3.64/26</external-ip-pool>
+        </external-ip-address-pool>
+        <subscriber-match>
+          <match-id>1</match-id>
+          <subnet>172.21.0.0/16</subnet>
+        </subscriber-match>
+        <subscriber-match>
+          <match-id>2</match-id>
+          <subnet>10.191.15.0/24</subnet>
+        </subscriber-match>
+        <external-realm>
+          <external-interface>eth2</external-interface>
+        </external-realm>
+      </policy>
+    </instance>
+  </instances>
+</nat>

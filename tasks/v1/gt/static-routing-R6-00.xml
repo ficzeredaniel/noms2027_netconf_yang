@@ -1,0 +1,31 @@
+<routing xmlns="urn:ietf:params:xml:ns:yang:ietf-routing" xmlns:rt="urn:ietf:params:xml:ns:yang:ietf-routing">
+  <control-plane-protocols>
+    <control-plane-protocol>
+      <type>rt:static</type>
+      <name>static3</name>
+      <static-routes>
+        <ipv6 xmlns="urn:ietf:params:xml:ns:yang:ietf-ipv6-unicast-routing">
+          <route>
+            <destination-prefix>fd1f:371d:2fc2::/48</destination-prefix>
+            <next-hop>
+              <next-hop-list>
+                <next-hop>
+                  <index>1</index>
+                  <next-hop-address>fde2:c5c5:cd7a:7fb5::e414</next-hop-address>
+                </next-hop>
+                <next-hop>
+                  <index>2</index>
+                  <next-hop-address>fde2:c5c5:cd7a:7fb5::885</next-hop-address>
+                </next-hop>
+                <next-hop>
+                  <index>3</index>
+                  <next-hop-address>fde2:c5c5:cd7a:7fb5::8282</next-hop-address>
+                </next-hop>
+              </next-hop-list>
+            </next-hop>
+          </route>
+        </ipv6>
+      </static-routes>
+    </control-plane-protocol>
+  </control-plane-protocols>
+</routing>

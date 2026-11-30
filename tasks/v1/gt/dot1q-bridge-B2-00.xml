@@ -1,0 +1,48 @@
+<bridges xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge" xmlns:dot1q="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+  <bridge>
+    <name>br0</name>
+    <address>E2-39-65-4F-11-D6</address>
+    <bridge-type>dot1q:customer-vlan-bridge</bridge-type>
+    <component>
+      <name>comp1</name>
+      <type>dot1q:c-vlan-component</type>
+      <filtering-database>
+        <vlan-registration-entry>
+          <database-id>1</database-id>
+          <vids>3425</vids>
+          <port-map>
+            <port-ref>1</port-ref>
+            <static-vlan-registration-entries>
+              <vlan-transmitted>untagged</vlan-transmitted>
+            </static-vlan-registration-entries>
+          </port-map>
+        </vlan-registration-entry>
+      </filtering-database>
+      <bridge-vlan>
+        <vlan>
+          <vid>1765</vid>
+          <name>storage</name>
+        </vlan>
+        <vlan>
+          <vid>2094</vid>
+          <name>hmi</name>
+        </vlan>
+        <vlan>
+          <vid>3425</vid>
+          <name>lab</name>
+        </vlan>
+      </bridge-vlan>
+    </component>
+  </bridge>
+</bridges>
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type">
+  <interface>
+    <name>eth1</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <bridge-port xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+      <bridge-name>br0</bridge-name>
+      <component-name>comp1</component-name>
+      <pvid>3425</pvid>
+    </bridge-port>
+  </interface>
+</interfaces>

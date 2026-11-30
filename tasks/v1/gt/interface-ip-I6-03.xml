@@ -1,0 +1,20 @@
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type">
+  <interface>
+    <name>eth5</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <ipv4 xmlns="urn:ietf:params:xml:ns:yang:ietf-ip">
+      <address>
+        <ip>172.21.91.144</ip>
+        <prefix-length>27</prefix-length>
+      </address>
+      <neighbor>
+        <ip>172.21.91.148</ip>
+        <link-layer-address>aa:5b:1b:dc:e8:f3</link-layer-address>
+      </neighbor>
+      <neighbor>
+        <ip>172.21.91.142</ip>
+        <link-layer-address>1e:ca:ae:4d:a2:58</link-layer-address>
+      </neighbor>
+    </ipv4>
+  </interface>
+</interfaces>

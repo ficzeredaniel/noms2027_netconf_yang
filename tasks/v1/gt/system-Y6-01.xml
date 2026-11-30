@@ -1,0 +1,40 @@
+<system xmlns="urn:ietf:params:xml:ns:yang:ietf-system">
+  <contact>Campus Networking</contact>
+  <hostname>sw-19</hostname>
+  <location>Building A, rack 4</location>
+  <ntp>
+    <server>
+      <name>ntp1</name>
+      <udp>
+        <address>192.168.161.252</address>
+      </udp>
+    </server>
+    <server>
+      <name>ntp2</name>
+      <udp>
+        <address>10.191.223.29</address>
+      </udp>
+      <prefer>true</prefer>
+    </server>
+  </ntp>
+  <dns-resolver>
+    <server>
+      <name>dns1</name>
+      <udp-and-tcp>
+        <address>172.16.214.12</address>
+      </udp-and-tcp>
+    </server>
+    <server>
+      <name>dns2</name>
+      <udp-and-tcp>
+        <address>172.31.125.169</address>
+      </udp-and-tcp>
+    </server>
+    <server>
+      <name>dns3</name>
+      <udp-and-tcp>
+        <address>192.168.120.97</address>
+      </udp-and-tcp>
+    </server>
+  </dns-resolver>
+</system>

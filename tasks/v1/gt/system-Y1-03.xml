@@ -1,0 +1,5 @@
+<system xmlns="urn:ietf:params:xml:ns:yang:ietf-system">
+  <contact>Plant Automation</contact>
+  <hostname>core-32</hostname>
+  <location>Server room 2</location>
+</system>

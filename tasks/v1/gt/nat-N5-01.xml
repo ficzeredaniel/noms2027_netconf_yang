@@ -1,0 +1,28 @@
+<nat xmlns="urn:ietf:params:xml:ns:yang:ietf-nat" xmlns:nat="urn:ietf:params:xml:ns:yang:ietf-nat">
+  <instances>
+    <instance>
+      <id>16</id>
+      <enable>true</enable>
+      <type>nat:napt44</type>
+      <policy>
+        <id>2</id>
+        <external-ip-address-pool>
+          <pool-id>1</pool-id>
+          <external-ip-pool>100.90.56.167/32</external-ip-pool>
+        </external-ip-address-pool>
+        <subscriber-match>
+          <match-id>1</match-id>
+          <subnet>172.22.251.0/24</subnet>
+        </subscriber-match>
+        <port-allocation-type>port-range-allocation</port-allocation-type>
+        <port-set>
+          <port-set-size>256</port-set-size>
+        </port-set>
+        <notify-pool-usage>
+          <low-threshold>50</low-threshold>
+          <high-threshold>85</high-threshold>
+        </notify-pool-usage>
+      </policy>
+    </instance>
+  </instances>
+</nat>

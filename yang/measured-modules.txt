@@ -1,0 +1,25 @@
+# Measured modules: docs/protokoll.md ch. 4 (seven areas). One module name per line.
+# The baseline (6.1) has no configuration in these modules; `make reset` clears them.
+# Interface and IP
+ietf-interfaces
+ietf-ip
+iana-if-type
+# Static routing
+ietf-routing
+ietf-ipv4-unicast-routing
+ietf-ipv6-unicast-routing
+# ACL
+ietf-access-control-list
+ietf-packet-fields
+ietf-ethertypes
+# NAT
+ietf-nat
+# System (DNS, NTP)
+ietf-system
+# 802.1Q bridge
+ieee802-dot1q-bridge
+ieee802-dot1q-types
+ieee802-types
+# TSN scheduling
+ieee802-dot1q-sched
+ieee802-dot1q-sched-bridge

@@ -1,0 +1,29 @@
+<nat xmlns="urn:ietf:params:xml:ns:yang:ietf-nat" xmlns:nat="urn:ietf:params:xml:ns:yang:ietf-nat">
+  <instances>
+    <instance>
+      <id>7</id>
+      <enable>true</enable>
+      <type>nat:basic-nat44</type>
+      <mapping-table>
+        <mapping-entry>
+          <index>1</index>
+          <type>static</type>
+          <internal-src-address>172.23.178.110/32</internal-src-address>
+          <external-src-address>100.125.79.227/32</external-src-address>
+        </mapping-entry>
+        <mapping-entry>
+          <index>2</index>
+          <type>static</type>
+          <internal-src-address>172.23.178.72/32</internal-src-address>
+          <external-src-address>100.125.79.231/32</external-src-address>
+        </mapping-entry>
+        <mapping-entry>
+          <index>3</index>
+          <type>static</type>
+          <internal-src-address>172.23.178.209/32</internal-src-address>
+          <external-src-address>100.125.79.236/32</external-src-address>
+        </mapping-entry>
+      </mapping-table>
+    </instance>
+  </instances>
+</nat>

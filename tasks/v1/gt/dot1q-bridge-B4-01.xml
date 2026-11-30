@@ -1,0 +1,31 @@
+<bridges xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge" xmlns:dot1q="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+  <bridge>
+    <name>br1</name>
+    <address>26-E9-59-48-8D-67</address>
+    <bridge-type>dot1q:customer-vlan-bridge</bridge-type>
+    <component>
+      <name>comp1</name>
+      <type>dot1q:c-vlan-component</type>
+      <bridge-vlan>
+        <vlan>
+          <vid>1566</vid>
+          <name>printers</name>
+        </vlan>
+      </bridge-vlan>
+    </component>
+  </bridge>
+</bridges>
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type">
+  <interface>
+    <name>eth1</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <bridge-port xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+      <bridge-name>br1</bridge-name>
+      <component-name>comp1</component-name>
+      <default-priority>4</default-priority>
+      <priority-regeneration>
+        <priority0>4</priority0>
+      </priority-regeneration>
+    </bridge-port>
+  </interface>
+</interfaces>

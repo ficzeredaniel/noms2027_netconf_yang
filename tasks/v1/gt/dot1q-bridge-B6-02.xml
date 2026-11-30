@@ -1,0 +1,43 @@
+<bridges xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge" xmlns:dot1q="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+  <bridge>
+    <name>sw0</name>
+    <address>AE-9A-C8-D6-33-22</address>
+    <bridge-type>dot1q:customer-vlan-bridge</bridge-type>
+    <component>
+      <name>c-vlan</name>
+      <type>dot1q:c-vlan-component</type>
+      <filtering-database>
+        <aging-time>600</aging-time>
+      </filtering-database>
+      <bridge-vlan>
+        <vlan>
+          <vid>2980</vid>
+          <name>guests</name>
+        </vlan>
+      </bridge-vlan>
+    </component>
+  </bridge>
+</bridges>
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type">
+  <interface>
+    <name>eth1</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <bridge-port xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+      <bridge-name>sw0</bridge-name>
+      <component-name>c-vlan</component-name>
+      <traffic-class>
+        <traffic-class-table>
+          <number-of-traffic-classes>8</number-of-traffic-classes>
+          <priority0>0</priority0>
+          <priority1>1</priority1>
+          <priority2>2</priority2>
+          <priority3>3</priority3>
+          <priority4>4</priority4>
+          <priority5>5</priority5>
+          <priority6>6</priority6>
+          <priority7>7</priority7>
+        </traffic-class-table>
+      </traffic-class>
+    </bridge-port>
+  </interface>
+</interfaces>

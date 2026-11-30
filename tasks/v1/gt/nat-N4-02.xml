@@ -1,0 +1,37 @@
+<nat xmlns="urn:ietf:params:xml:ns:yang:ietf-nat" xmlns:nat="urn:ietf:params:xml:ns:yang:ietf-nat">
+  <instances>
+    <instance>
+      <id>18</id>
+      <enable>true</enable>
+      <type>nat:dst-nat</type>
+      <mapping-table>
+        <mapping-entry>
+          <index>1</index>
+          <type>static</type>
+          <transport-protocol>17</transport-protocol>
+          <internal-dst-address>192.168.15.5/32</internal-dst-address>
+          <internal-dst-port>
+            <start-port-number>1194</start-port-number>
+          </internal-dst-port>
+          <external-dst-address>100.89.145.202/32</external-dst-address>
+          <external-dst-port>
+            <start-port-number>1194</start-port-number>
+          </external-dst-port>
+        </mapping-entry>
+        <mapping-entry>
+          <index>2</index>
+          <type>static</type>
+          <transport-protocol>17</transport-protocol>
+          <internal-dst-address>192.168.15.127/32</internal-dst-address>
+          <internal-dst-port>
+            <start-port-number>3000</start-port-number>
+          </internal-dst-port>
+          <external-dst-address>100.89.145.202/32</external-dst-address>
+          <external-dst-port>
+            <start-port-number>53</start-port-number>
+          </external-dst-port>
+        </mapping-entry>
+      </mapping-table>
+    </instance>
+  </instances>
+</nat>

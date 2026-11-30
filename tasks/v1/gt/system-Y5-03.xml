@@ -1,0 +1,15 @@
+<system xmlns="urn:ietf:params:xml:ns:yang:ietf-system" xmlns:sys="urn:ietf:params:xml:ns:yang:ietf-system">
+  <radius>
+    <server>
+      <name>radius1</name>
+      <udp>
+        <address>192.168.219.109</address>
+        <shared-secret>Sec1d57fa11</shared-secret>
+      </udp>
+      <authentication-type>sys:radius-chap</authentication-type>
+    </server>
+  </radius>
+  <authentication>
+    <user-authentication-order>sys:radius</user-authentication-order>
+  </authentication>
+</system>

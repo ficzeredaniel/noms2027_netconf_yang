@@ -1,0 +1,43 @@
+<bridges xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge" xmlns:dot1q="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+  <bridge>
+    <name>br0</name>
+    <address>B2-73-1C-9E-4F-AA</address>
+    <bridge-type>dot1q:customer-vlan-bridge</bridge-type>
+    <component>
+      <name>cvc1</name>
+      <type>dot1q:c-vlan-component</type>
+      <filtering-database>
+        <aging-time>1800</aging-time>
+      </filtering-database>
+      <bridge-vlan>
+        <vlan>
+          <vid>78</vid>
+          <name>sensors</name>
+        </vlan>
+      </bridge-vlan>
+    </component>
+  </bridge>
+</bridges>
+<interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces" xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type">
+  <interface>
+    <name>eth1</name>
+    <type>ianaift:ethernetCsmacd</type>
+    <bridge-port xmlns="urn:ieee:std:802.1Q:yang:ieee802-dot1q-bridge">
+      <bridge-name>br0</bridge-name>
+      <component-name>cvc1</component-name>
+      <traffic-class>
+        <traffic-class-table>
+          <number-of-traffic-classes>2</number-of-traffic-classes>
+          <priority0>0</priority0>
+          <priority1>0</priority1>
+          <priority2>0</priority2>
+          <priority3>0</priority3>
+          <priority4>1</priority4>
+          <priority5>1</priority5>
+          <priority6>1</priority6>
+          <priority7>1</priority7>
+        </traffic-class-table>
+      </traffic-class>
+    </bridge-port>
+  </interface>
+</interfaces>
