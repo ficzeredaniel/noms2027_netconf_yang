@@ -1,0 +1,69 @@
+{
+ "params": {
+  "models": [
+   "m-a",
+   "m-b",
+   "m-c"
+  ],
+  "sd_task": 1.5,
+  "sd_model": 0.7,
+  "sd_task_model": 0.7,
+  "node_b0": -2.541494124417464,
+  "node_b": {
+   "ns_switch": 0.6931471805599453,
+   "xmod_boundary": 0.6931471805599453,
+   "identityref": 0.6931471805599453
+  },
+  "c0": -1.3862943611198908,
+  "or_h3": 2.0,
+  "r0": -0.3809607915937764,
+  "or_h4": 2.718281828459045,
+  "form_share": 0.6,
+  "sd_form_task": 1.5,
+  "inherited_share": 0.0
+ },
+ "sims": 100,
+ "nAGQ": 1,
+ "seed": 20261208,
+ "h5_bootstrap": 2000,
+ "summary": {
+  "90": {
+   "H1a": {
+    "power_holm": 0.96,
+    "power_alpha": 0.97,
+    "gee_share": 0.01
+   },
+   "H1b": {
+    "power_holm": 1.0,
+    "power_alpha": 1.0,
+    "gee_share": 0.01
+   },
+   "H2": {
+    "power_holm": 0.94,
+    "power_alpha": 0.96,
+    "gee_share": 0.23
+   },
+   "H3": {
+    "power_holm": 0.89,
+    "power_alpha": 0.95,
+    "gee_share": 0.39
+   },
+   "H4": {
+    "power_holm": 0.97,
+    "power_alpha": 0.99,
+    "gee_share": 0.0
+   },
+   "H5": {
+    "power_holm": 0.63,
+    "power_alpha": 0.67,
+    "gee_share": null
+   }
+  }
+ },
+ "script": {
+  "analysis/power.py": "8528885391fabd978746c32b5d4c0efb85ba4ad2150533929cdb9ad1d1975229",
+  "analysis/synthetic.py": "8cfd920e9e1379e9566bf75aa9d2143eb21807b625978fd705df5a1204347c64",
+  "analysis/primary.py": "aa115a7289e4a58dc8911667208ae007744b2bef77a72004c5ad69c3a418fd29",
+  "analysis/primary_glmm.R": "1ccaeb7f9d1df7c5f414a8076e7d2d9f2f694b76c089981fdd79eaa1c30b14fd"
+ }
+}

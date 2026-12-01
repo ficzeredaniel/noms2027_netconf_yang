@@ -1,0 +1,229 @@
+{
+ "params": {
+  "models": [
+   "m-a",
+   "m-b",
+   "m-c"
+  ],
+  "sd_task": 1.5,
+  "sd_model": 0.7,
+  "sd_task_model": 0.7,
+  "node_b0": -2.541494124417464,
+  "node_b": {
+   "ns_switch": 0.6931471805599453,
+   "xmod_boundary": 0.6931471805599453,
+   "identityref": 0.6931471805599453
+  },
+  "c0": -1.3862943611198908,
+  "or_h3": 2.0,
+  "r0": -0.3809607915937764,
+  "or_h4": 2.718281828459045,
+  "form_share": 0.6,
+  "sd_form_task": 1.5,
+  "inherited_share": 0.0
+ },
+ "sims": 500,
+ "nAGQ": 0,
+ "seed": 20261208,
+ "h5_bootstrap": 2000,
+ "summary": {
+  "60": {
+   "H1a": {
+    "power_holm": 0.746,
+    "power_alpha": 0.854,
+    "gee_share": 0.0
+   },
+   "H1b": {
+    "power_holm": 0.98,
+    "power_alpha": 0.996,
+    "gee_share": 0.0
+   },
+   "H2": {
+    "power_holm": 0.762,
+    "power_alpha": 0.842,
+    "gee_share": 0.012
+   },
+   "H3": {
+    "power_holm": 0.674,
+    "power_alpha": 0.78,
+    "gee_share": 0.576
+   },
+   "H4": {
+    "power_holm": 0.722,
+    "power_alpha": 0.846,
+    "gee_share": 0.014
+   },
+   "H5": {
+    "power_holm": 0.46,
+    "power_alpha": 0.572,
+    "gee_share": null
+   }
+  },
+  "66": {
+   "H1a": {
+    "power_holm": 0.796,
+    "power_alpha": 0.89,
+    "gee_share": 0.0
+   },
+   "H1b": {
+    "power_holm": 0.97,
+    "power_alpha": 0.992,
+    "gee_share": 0.0
+   },
+   "H2": {
+    "power_holm": 0.8,
+    "power_alpha": 0.882,
+    "gee_share": 0.01
+   },
+   "H3": {
+    "power_holm": 0.68,
+    "power_alpha": 0.804,
+    "gee_share": 0.594
+   },
+   "H4": {
+    "power_holm": 0.78,
+    "power_alpha": 0.88,
+    "gee_share": 0.018
+   },
+   "H5": {
+    "power_holm": 0.432,
+    "power_alpha": 0.548,
+    "gee_share": null
+   }
+  },
+  "72": {
+   "H1a": {
+    "power_holm": 0.816,
+    "power_alpha": 0.894,
+    "gee_share": 0.0
+   },
+   "H1b": {
+    "power_holm": 0.994,
+    "power_alpha": 0.998,
+    "gee_share": 0.0
+   },
+   "H2": {
+    "power_holm": 0.846,
+    "power_alpha": 0.914,
+    "gee_share": 0.014
+   },
+   "H3": {
+    "power_holm": 0.772,
+    "power_alpha": 0.85,
+    "gee_share": 0.586
+   },
+   "H4": {
+    "power_holm": 0.842,
+    "power_alpha": 0.934,
+    "gee_share": 0.008
+   },
+   "H5": {
+    "power_holm": 0.552,
+    "power_alpha": 0.62,
+    "gee_share": null
+   }
+  },
+  "78": {
+   "H1a": {
+    "power_holm": 0.868,
+    "power_alpha": 0.92,
+    "gee_share": 0.0
+   },
+   "H1b": {
+    "power_holm": 0.992,
+    "power_alpha": 0.998,
+    "gee_share": 0.0
+   },
+   "H2": {
+    "power_holm": 0.836,
+    "power_alpha": 0.912,
+    "gee_share": 0.002
+   },
+   "H3": {
+    "power_holm": 0.804,
+    "power_alpha": 0.866,
+    "gee_share": 0.566
+   },
+   "H4": {
+    "power_holm": 0.886,
+    "power_alpha": 0.948,
+    "gee_share": 0.018
+   },
+   "H5": {
+    "power_holm": 0.6,
+    "power_alpha": 0.658,
+    "gee_share": null
+   }
+  },
+  "84": {
+   "H1a": {
+    "power_holm": 0.89,
+    "power_alpha": 0.936,
+    "gee_share": 0.0
+   },
+   "H1b": {
+    "power_holm": 0.996,
+    "power_alpha": 1.0,
+    "gee_share": 0.0
+   },
+   "H2": {
+    "power_holm": 0.88,
+    "power_alpha": 0.926,
+    "gee_share": 0.004
+   },
+   "H3": {
+    "power_holm": 0.832,
+    "power_alpha": 0.888,
+    "gee_share": 0.628
+   },
+   "H4": {
+    "power_holm": 0.896,
+    "power_alpha": 0.95,
+    "gee_share": 0.004
+   },
+   "H5": {
+    "power_holm": 0.648,
+    "power_alpha": 0.692,
+    "gee_share": null
+   }
+  },
+  "90": {
+   "H1a": {
+    "power_holm": 0.928,
+    "power_alpha": 0.956,
+    "gee_share": 0.0
+   },
+   "H1b": {
+    "power_holm": 1.0,
+    "power_alpha": 1.0,
+    "gee_share": 0.0
+   },
+   "H2": {
+    "power_holm": 0.918,
+    "power_alpha": 0.946,
+    "gee_share": 0.004
+   },
+   "H3": {
+    "power_holm": 0.864,
+    "power_alpha": 0.914,
+    "gee_share": 0.556
+   },
+   "H4": {
+    "power_holm": 0.932,
+    "power_alpha": 0.956,
+    "gee_share": 0.004
+   },
+   "H5": {
+    "power_holm": 0.596,
+    "power_alpha": 0.638,
+    "gee_share": null
+   }
+  }
+ },
+ "script": {
+  "analysis/power.py": "8528885391fabd978746c32b5d4c0efb85ba4ad2150533929cdb9ad1d1975229",
+  "analysis/synthetic.py": "8cfd920e9e1379e9566bf75aa9d2143eb21807b625978fd705df5a1204347c64",
+  "analysis/primary.py": "aa115a7289e4a58dc8911667208ae007744b2bef77a72004c5ad69c3a418fd29",
+  "analysis/primary_glmm.R": "1ccaeb7f9d1df7c5f414a8076e7d2d9f2f694b76c089981fdd79eaa1c30b14fd"
+ }
+}

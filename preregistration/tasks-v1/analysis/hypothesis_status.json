@@ -1,0 +1,28 @@
+{
+ "T": 90,
+ "rule": "9.7: simulated power (Holm) < 0.5 -> exploratory",
+ "power_holm": {
+  "H1a": 0.928,
+  "H1b": 1.0,
+  "H2": 0.918,
+  "H3": 0.864,
+  "H4": 0.932,
+  "H5": 0.596
+ },
+ "status": {
+  "H1a": "confirmatory",
+  "H1b": "confirmatory",
+  "H2": "confirmatory",
+  "H3": "confirmatory",
+  "H4": "confirmatory",
+  "H5": "confirmatory"
+ },
+ "power_file_sims": 500,
+ "source": {
+  "file": "analysis/derived/power-nagq0-v2/power.json",
+  "sha256": "900cc14562a97a635d2e02b534344e4bfb162d8d86dd3d16a379723091e567e9",
+  "nAGQ": 0,
+  "seed": 20261208
+ },
+ "approved_by_user": "2026-11-30"
+}
