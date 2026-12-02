@@ -25,3 +25,11 @@ Files copied unchanged from the tags of the study repository.
 | `tasks-v1/analysis/primary_glmm.R` | `b8203cfdf6e799e78865b47585bdfe5ab916e5a596b13f769f89a3504543f1c4` |
 | `tasks-v1/analysis/secondary.py` | `3115692ed18c4dc5479e516ac1e10bc7cd4e10dd313495ac726745f49654c6f4` |
 | `tasks-v1/docs/protokoll.md` | `6b81c9c1ff427b2efb2d9b0ca38993789a91ba22975861b7d3dcb474df6009b9` |
+
+## Added later (D-107)
+
+Copied unchanged from the same tag after the snapshot was made.
+
+| File | sha256 |
+|---|---|
+| `tasks-v1/intents/vocab.py` | `39fe47664e9bb2f50636170c3331419d6d62098c55444151caaa4492e5f387b5` |

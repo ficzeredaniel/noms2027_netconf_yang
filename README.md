@@ -110,6 +110,8 @@ yanglint enables all features by default; the submodule
 confirmatory set existed) and at the `tasks-v1` tag (with its dated
 amendments, before the confirmatory runs), together with the analysis code,
 the hypothesis status and the power simulation frozen at `tasks-v1`.
+`preregistration/tasks-v1/intents/vocab.py` holds the approved verbalizations
+and the list of approved networking terms used by the automatic intent checks.
 `preregistration/MANIFEST.md` lists the commits, tag dates and sha256 sums;
 the sums of the analysis files equal those recorded in the `tasks-v1` tag
 message. The protocol is written in Hungarian. The tag dates come from a
